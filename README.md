@@ -1,9 +1,1 @@
-<img width="439" height="57" alt="Снимок экрана 2026-02-28 195149" src="https://github.com/user-attachments/assets/0c4881e5-45bb-465f-aebd-a65b8ce5368a" />
-<img width="609" height="460" alt="Снимок экрана 2026-02-28 201602" src="https://github.com/user-attachments/assets/1717fd32-131b-4606-8bdb-afa90a02df93" />
-<img width="401" height="251" alt="Снимок экрана 2026-02-28 201450" src="https://github.com/user-attachments/assets/ac746b33-16b6-48ff-ade6-d505a20dafed" />
-<img width="402" height="152" alt="Снимок экрана 2026-02-28 201438" src="https://github.com/user-attachments/assets/41c74304-69aa-410a-84fa-3feaf21e34d4" />
-<img width="410" height="375" alt="Снимок экрана 2026-02-28 201414" src="https://github.com/user-attachments/assets/47637161-407c-407b-b757-3a619b11db88" />
-<img width="513" height="85" alt="Снимок экрана 2026-02-28 201355" src="https://github.com/user-attachments/assets/6b072748-9a83-42d2-b0fa-139b76d1ee24" />
-<img width="506" height="73" alt="Снимок экрана 2026-02-28 200721" src="https://github.com/user-attachments/assets/a172e10e-de79-4a1b-a875-30bf9a4e818d" />
-<img width="561" height="65" alt="Снимок экрана 2026-02-28 200643" src="https://github.com/user-attachments/assets/63cf2bea-8eee-4713-a3e7-1a98db20e4cc" />
-<img width="507" height="81" alt="Снимок экрана 2026-02-28 200352" src="https://github.com/user-attachments/assets/4ba2243b-7dc4-4a04-971b-63d10728fbf8" />
+
